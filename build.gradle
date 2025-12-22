@@ -5,10 +5,10 @@ buildscript {
         agp_version1 = '8.11.1'
     }
     repositories {
-        jcenter()
+//        jcenter()
+        google()
         mavenCentral()
         maven { url 'https://maven.google.com' }
-        google()
     }
     dependencies {
         classpath "com.android.tools.build:gradle:$agp_version1"
@@ -18,10 +18,10 @@ buildscript {
 
 allprojects {
     repositories {
-        jcenter()
+//        jcenter()
+        google()
         mavenCentral()
         maven { url "https://jitpack.io" }
-        google()
     }
 }
 

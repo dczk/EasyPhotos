@@ -786,7 +786,9 @@ public class EasyPhotosActivity extends AppCompatActivity implements AlbumItemsA
 
         rvAlbumItems = findViewById(R.id.rv_album_items);
         albumItemList.clear();
-        albumItemList.addAll(albumModel.getAlbumItems());
+        if(albumModel.getAlbumItems() != null){
+            albumItemList.addAll(albumModel.getAlbumItems());
+        }
 
         if (Setting.hasAlbumItemsAd()) {
             int albumItemsAdIndex = 2;
