@@ -6,8 +6,8 @@ android {
     defaultConfig {
         minSdkVersion 21
         targetSdkVersion 35
-        versionCode 3
-        versionName "1.5"
+        versionCode 4
+        versionName "X5_1.6"
         vectorDrawables.useSupportLibrary = true
     }
     buildTypes {
